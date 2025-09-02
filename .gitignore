@@ -1,0 +1,44 @@
+# Pytest
+.cache/
+.pytest_cache/
+
+# Pycharm
+.idea/*
+
+*.pyc
+
+# Python 特定文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+.python-version
+
+# 虚拟环境（确保包含）
+.venv/
+venv/
+env/
+ENV/
+
+# 包构建生成物
+build/
+dist/
+*.egg-info/
+*.egg
+
+# 测试相关（根据你的项目需要）
+allure-results/
+test-reports/
+screenshots/
+*.apk
+*.ipa
+
+# 编辑器文件
+.vscode/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
